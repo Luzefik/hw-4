@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+.vscode/
+*.env
+.env
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+# competition data and run outputs
+*-ucu-ai-2026/
+data/
+outputs/
+submission*.csv

@@ -1,0 +1,17 @@
+# Python 3.12 or 3.13 (vLLM has no build for 3.15): uv venv --python 3.12 && uv pip install -r requirements.txt
+# vLLM pins its own torch and transformers versions, so it is listed first and they are not pinned here.
+vllm
+peft
+accelerate
+sentencepiece
+kagglehub
+kaggle
+huggingface_hub
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tqdm
+jupyter
+ipywidgets
